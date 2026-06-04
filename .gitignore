@@ -1,0 +1,6 @@
+*.pdf 
+*.docx 
+*.txt 
+*.exe 
+*.zip 
+__pycache__/ 
